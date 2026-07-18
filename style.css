@@ -16,6 +16,35 @@ scroll-behavior:smooth;
 html{
 scroll-behavior:smooth;
 }
+.project-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin-top:10px;
+}
+.btns{
+    min-width: 100px;
+    padding: 8px 18px;
+    border-radius: 10px;
+    border: none;
+    background-color: #00e5ff;
+    cursor:pointer;
+    transition:.3s;
+}
+.btns:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 20px cyan;
+}
+.btnlink{
+    display:block;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-family: sans-serif;
+    white-space:nowrap;
+}
 
 body{
 
@@ -30,7 +59,59 @@ overflow-x:hidden;
     margin-top: -40px;
     border-bottom: 2px solid cyan;
 }
-
+.p2{
+    height: 190px;
+    margin-left: -30px;
+    margin-top: -40px;
+    border-bottom: 2px solid cyan;
+}
+.p3{
+    height: 190px;
+    margin-left: -30px;
+    margin-top: -40px;
+    border-bottom: 2px solid cyan;
+}
+.p5{
+    width: 355px;
+    height: 190px;
+    margin-left: -30px;
+    margin-top: -40px;
+    border-bottom: 2px solid cyan;
+}
+.p6{
+    margin-left: -30px;
+    margin-top: -40px;
+    border-bottom: 2px solid cyan;
+}
+.p7{
+    width: 360px;
+    margin-left: -35px;
+    margin-top: -40px;
+    border-bottom: 2px solid cyan;
+}
+.contactbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+}
+.myinfo{
+    max-width:700px;
+    width:100%;
+    text-align:center;
+    background:#111;
+    border:1px solid rgba(0,229,255,.2);
+    box-shadow:0 0 25px rgba(0,229,255,.15);
+    border-radius:20px;
+    padding:40px 30px;
+}
+.myinfo h3{
+    font-size:20px;
+    font-weight:600;
+    line-height:1.8;
+    word-break:break-word;
+    color:#cfcfcf;
+}
 /* Scroll Bar */
 
 ::-webkit-scrollbar{
@@ -977,11 +1058,7 @@ box-shadow:0 0 35px cyan;
 
 
 
-/*====================================
 
-FOOTER
-
-=====================================*/
 
 footer{
 
@@ -1017,11 +1094,7 @@ font-size:15px;
 
 
 
-/*====================================
 
-RESPONSIVE
-
-=====================================*/
 
 @media(max-width:992px){
 
@@ -1264,6 +1337,34 @@ padding:15px;
 
 }
 
+.project-buttons{
+
+flex-direction:column;
+
+width:100%;
+
+}
+
+.btns{
+
+width:100%;
+
+min-width:unset;
+
+}
+
+.myinfo{
+
+padding:30px 20px;
+
+}
+
+.myinfo h3{
+
+font-size:16px;
+
+}
+
 }
 
 
@@ -1346,6 +1447,3 @@ PLACEHOLDER
 color:#8d8d8d;
 
 }
-
-
-
