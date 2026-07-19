@@ -1,16 +1,3 @@
-/*=====================================
-
-WASSI HUSSAIN PORTFOLIO
-
-script.js
-
-======================================*/
-
-
-/*=========================
-Typing Effect
-==========================*/
-
 const typingText = document.querySelector(".typing");
 
 const words = [
@@ -69,12 +56,6 @@ function typeEffect() {
 
 typeEffect();
 
-
-
-/*=========================
-Mobile Menu
-==========================*/
-
 const menuBtn = document.querySelector(".menu-btn");
 
 const navLinks = document.querySelector(".nav-links");
@@ -98,10 +79,6 @@ menuBtn.addEventListener("click", () => {
 });
 
 
-/*=========================
-Close Menu on Click
-==========================*/
-
 document.querySelectorAll(".nav-links a").forEach(link => {
 
     link.addEventListener("click", () => {
@@ -115,9 +92,6 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 });
 
 
-/*=========================
-Scroll Progress Bar
-==========================*/
 
 const progressBar = document.getElementById("progress-bar");
 
@@ -135,10 +109,6 @@ window.addEventListener("scroll", () => {
 
 });
 
-
-/*=========================
-Navbar Background
-==========================*/
 
 const navbar = document.querySelector(".navbar");
 
@@ -161,11 +131,6 @@ window.addEventListener("scroll", () => {
     }
 
 });
-
-
-/*=========================
-Reveal Animation
-==========================*/
 
 const reveals = document.querySelectorAll(
     ".about-card,.skill,.project-card,.contact form"
@@ -206,11 +171,6 @@ window.addEventListener("scroll", reveal);
 reveal();
 
 
-
-/*=========================
-Active Navbar Links
-==========================*/
-
 const sections = document.querySelectorAll("section");
 
 const navItems = document.querySelectorAll(".nav-links a");
@@ -246,9 +206,6 @@ window.addEventListener("scroll", () => {
 });
 
 
-/*=========================
-Smooth Button Hover
-==========================*/
 
 document.querySelectorAll(".btn").forEach(btn => {
 
@@ -267,10 +224,5 @@ document.querySelectorAll(".btn").forEach(btn => {
     });
 
 });
-
-
-/*=========================
-Console Message
-==========================*/
 
 console.log("%cPortfolio by Wassi Hussain", "color:#00e5ff;font-size:20px;font-weight:bold;");
